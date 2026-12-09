@@ -1,0 +1,21 @@
+body{
+background:#9966CC
+
+}
+h1{
+font-size:70px;
+  color:#00FFFF;
+}
+h2{
+font-size:47px;
+  color:#FF7E00;
+border-bottom: 3px  solid #5D8AA8;
+  padding-bottom: 8px;
+}
+h3 {
+     color: #00FFFF;
+}
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
